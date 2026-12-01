@@ -1,6 +1,21 @@
 {
  "days": [
   {
+   "date": "2026-12-02",
+   "jobs": [
+    {
+     "name": "每日创意小工具",
+     "emoji": "🛠️",
+     "time": "03:00",
+     "status": "ok",
+     "duration_min": 0,
+     "preview": "线上 200 ✓，发布完成。汇报如下：\n\n🔧 [2026-12-02] 每日创意小工具 #80：HANZIGRID · 田字格字帖生成器\n💡 一句话介绍：粘贴生字表，即刻生成可打印的 A4 田字格/米字格描红字帖——描写交替、深浅可调、即预览即打印，孩子练字不用再到处找模板网站。\n\n🧠 创意来源：HN Algolia 调研命中 [Copyworks](htt",
+     "full": "线上 200 ✓，发布完成。汇报如下：\n\n🔧 [2026-12-02] 每日创意小工具 #80：HANZIGRID · 田字格字帖生成器\n💡 一句话介绍：粘贴生字表，即刻生成可打印的 A4 田字格/米字格描红字帖——描写交替、深浅可调、即预览即打印，孩子练字不用再到处找模板网站。\n\n🧠 创意来源：HN Algolia 调研命中 [Copyworks](https://news.ycombinator.com/item?id=copyworks)（汉字字帖带声调色，Show HN 2026-03）和一批 printable worksheet generator（数学/涂色页/AI 工作表）。原创点：纯本地单文件零上传（现成站全要注册/上传/水印），描写交替（1 描 N 写）/全描红/全空格三模式，田/米/方三格制红虚线导引，描红深浅滑杆（8–42% 透明度范字），96dpi 精确 A4 几何（794×1123，13×17 格）+ 逐页 2× PNG 导出 + `#selftest` 内置自测。\n\n🛠️ 在线使用：https://xiangjianan.github.io/daily-tools/copybook-20261202/ ｜源码：https://github.com/xiangjianan/daily-tools/tree/main/copybook-20261202\n\n⚖️ 今日取舍：简化了拼音栏（多音字与标注词典不做，留给迭代）；描红范字走系统楷体栈而非嵌字体，不同设备字形略有差异（诚实标注在 README）；打印配色尚未做「省墨黑白模式」。自检全绿：CORE 单测 12/12（首跑 3 FAIL 均为测试期望错）、页内 `#selftest` 13/13、浏览器全流程冒烟 + PNG 导出拦截验证 + 控制台零报错。明天可迭代：拼音自动标注、笔顺资源接入、字帖网格线颜色主题。\n\n摘要已归档：`~/.hermes/cron/output/daily-creative-tool/2026-12-02_issue80_copybook.md`",
+     "job_id": "6ff8e716c927"
+    }
+   ]
+  },
+  {
    "date": "2026-12-01",
    "jobs": [
     {
