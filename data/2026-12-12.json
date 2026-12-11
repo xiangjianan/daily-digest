@@ -1,0 +1,15 @@
+{
+ "date": "2026-12-12",
+ "jobs": [
+  {
+   "name": "每日创意小工具",
+   "emoji": "🛠️",
+   "time": "03:00",
+   "status": "ok",
+   "duration_min": 0,
+   "preview": "🔧 [2026-12-12] 每日创意小工具 #90：YUELI 月历解码台\n💡 一句话介绍：公历⇄农历双向换算一页搞定——选个日期即刻出农历月日、干支生肖、节气节日，反向还能回答「爸妈的闰六月初三生日是公历哪天」，全年月相条把农历年的形状画给你看。\n🧠 创意来源：今天 HN Show HN 上的 offline 计算器趋势（Electronics Tool",
+   "full": "🔧 [2026-12-12] 每日创意小工具 #90：YUELI 月历解码台\n💡 一句话介绍：公历⇄农历双向换算一页搞定——选个日期即刻出农历月日、干支生肖、节气节日，反向还能回答「爸妈的闰六月初三生日是公历哪天」，全年月相条把农历年的形状画给你看。\n🧠 创意来源：今天 HN Show HN 上的 offline 计算器趋势（Electronics Toolbox 离线电路计算器等，https://news.ycombinator.com/search?query=show_hn+tool）延续了「把冷门知识做成一键解码台」的 IT-Tools/tiny-helpers 思路（https://tiny-helpers.dev/）；原创点在于不做黄历大杂烩，只回答两个真问题（今天农历几、农历生日哪天），并以「月宽 ∝ 真实天数」的全年月相条 + 闰月/小月的诚实边界做差异化——腊月是小月就没有「三十」。数据表程序化提取自开源 solarlunar（MIT，https://github.com/wmzy/solarlunar），并与独立 Python 实现 zhdate 双源对拍 1,954 个抽样日期（1901–2050 实用区间 100% 一致，远端年份 ±1 日分歧在页面如实标注）。\n🛠️ 在线使用：https://xiangjianan.github.io/daily-tools/yueli-20261212/｜源码：https://github.com/xiangjianan/daily-tools/tree/main/yueli-20261212\n⚖️ 今日取舍：只做农历节日（春节/元宵/端午/七夕/中秋/重阳/腊八/小年/除夕），砍掉了节气倒计时和公历节日，保持单屏不臃肿；干支生肖按正月初一分界并注明八字立春口径差异，不装懂；2050 年后的历表 ±1 日分歧如实披露而非掩饰。已验证：18 条 #selftest 断言、闰月反推与 zhdate 对拍一致、无头浏览器全流程走查零报错。明天可迭代：节气倒计时、节日提醒导出 .ics 日历文件。",
+   "job_id": "6ff8e716c927"
+  }
+ ]
+}
