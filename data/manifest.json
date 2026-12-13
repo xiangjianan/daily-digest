@@ -1,6 +1,21 @@
 {
  "days": [
   {
+   "date": "2026-12-14",
+   "jobs": [
+    {
+     "name": "每日创意小工具",
+     "emoji": "🛠️",
+     "time": "03:00",
+     "status": "ok",
+     "duration_min": 0,
+     "preview": "🔧 [2026-12-14] 每日创意小工具 #92：FLUIDTYPE 流动字号工坊\n\n💡 一句话介绍：输入两端视口与字号，即时产出可上线的 `clamp()` 流式字号；再拖动视口滑杆，亲眼看示例标题在「流动区」线性变化、还是被钳在两端——粘贴任何 `clamp()` 回来还能反向解出断点与斜率，把退化情况白话点破。\n\n🧠 创意来源：今天 HN Show",
+     "full": "🔧 [2026-12-14] 每日创意小工具 #92：FLUIDTYPE 流动字号工坊\n\n💡 一句话介绍：输入两端视口与字号，即时产出可上线的 `clamp()` 流式字号；再拖动视口滑杆，亲眼看示例标题在「流动区」线性变化、还是被钳在两端——粘贴任何 `clamp()` 回来还能反向解出断点与斜率，把退化情况白话点破。\n\n🧠 创意来源：今天 HN Show HN 的「WaveTinker：39 个纯浏览器音频工具，零上传」与「Unit Converter：键盘/读屏友好」再次印证纯本地零上传工具的势头，加上「LLM VRAM Calculator」的计算器趋势（hn.algolia.com 今日抓取）。品类上参考 Utopia.fyi 与 9elements min-max calculator 的流式字阶思路，**原创点**在于三合一：① 反向 X 光解码（市面工具几乎只做正向，粘贴 `clamp()` 反推断点并点名「中间值静态＝整段固定字号／两端相等＝死锁／断点为负＝流动段永不发生」）；② SVG 曲线上琥珀虚线钳制区 + 蓝色流动区的可视化与滑杆实况联动；③ 一键生成 Utopia 式五档 `:root` 流动字阶。已查重：91 期无排版字号类工具。\n\n🛠️ 在线使用：https://xiangjianan.github.io/daily-tools/fluidtype-20261214/ ｜源码：https://github.com/xiangjianan/daily-tools/tree/main/fluidtype-20261214 （commit cd697e3，Pages 已部署确认 200）\n\n⚖️ 今日取舍：最大的坑是自己踩的——`calc(A rem + B vw)` 的单位换算初版写错（vw 系数应为 1600k 而非 100k，常数项漏了 minRem 基准），生成的 CSS 会在中段视口被错误钳死；靠无头浏览器 `getComputedStyle` 对拍公式值抓出并修正（390px 视口实测 16.2648px vs 公式 16.265px，1280px 精确 32px）。还修了 tab 面板 `display` 冲突、SVG 负宽 rect 两个问题。简化了：px 输出变体、`em` 上下文、`min()/max()` 解码未做（页面如实标注）；16 条 #selftest + 双窗宽走查全过、零溢出零报错。明天可迭代：反向解码支持 `min()/max()`、按容器查询单位（cqw）的流式字号。",
+     "job_id": "6ff8e716c927"
+    }
+   ]
+  },
+  {
    "date": "2026-12-13",
    "jobs": [
     {
