@@ -1,6 +1,21 @@
 {
  "days": [
   {
+   "date": "2026-12-16",
+   "jobs": [
+    {
+     "name": "每日创意小工具",
+     "emoji": "🛠️",
+     "time": "03:00",
+     "status": "ok",
+     "duration_min": 0,
+     "preview": "🔧 [2026-12-16] 每日创意小工具 #94：CHMODDESK 权限九宫格\n\n💡 一句话介绍：点九宫格或粘贴 755 / rwxr-xr-x / ls -l 整行 / chmod 命令，八进制⇄符号串实时互译；文件与目录的 x 是两回事、特殊位、umask、高频报错诊断，一页讲透。\n\n🧠 创意来源：今天 HN Show HN 的「Regex for",
+     "full": "🔧 [2026-12-16] 每日创意小工具 #94：CHMODDESK 权限九宫格\n\n💡 一句话介绍：点九宫格或粘贴 755 / rwxr-xr-x / ls -l 整行 / chmod 命令，八进制⇄符号串实时互译；文件与目录的 x 是两回事、特殊位、umask、高频报错诊断，一页讲透。\n\n🧠 创意来源：今天 HN Show HN 的「Regex for Trees」（https://quarb.org/articles/regex-for-trees.html）让我想给正则做工具，但查重时发现 #18 Rxplain 正则翻译官已做过正则域，及时换道到 93 期从未碰过的 Linux 权限域；品类参考 IT-Tools（https://it-tools.tech）/ CyberChef 的单页小工具思路。原创点在于：① 文件 vs 目录双语义对照表——同一个位在文件上是「可运行」、目录上是「可进入」（目录的 x 是进门钥匙、r 是墙上名单），用你当前的权限在两个世界各翻译一遍，这是速查表从不点破的；② 大写 S/T 陷阱当场点名（`rwSr-xr-x`＝特殊位在但 x 关，形同虚设）；③ umask 实验室把 `666 & ~022 = 644` 的算式摆出来，点破为什么新文件不是 777 起步；④ 四个真实报错现场按序诊断（./run.sh Permission denied 四连查、共享目录删文件看的是目录的 w、能 cd 不能 ls 的 r/x 错位、同组写不动查 umask+SGID），外加 chmod 符号命令粘进来直接演示前后变化。\n\n🛠️ 在线使用：https://xiangjianan.github.io/daily-tools/chmoddesk-20261216/ ｜ 源码：https://github.com/xiangjianan/daily-tools/tree/main/chmoddesk-20261216\n\n⚖️ 今日取舍：简化了什么——chmod 符号模式的 `X` 语义按当前状态近似（GNU 完整规则需知道文件真实类型）、未做 umask 按目录区分 UMASK 项目、强制锁 `l` 位罕见场景直接礼貌拒绝不硬解；哪里还没打磨——视觉走查因无 vision provider 跳过了人工看图，仅靠 E2E 断言兜底；本轮无头实测抓出并修掉 3 个真 bug（八进制数值被十进制字符串化显示成 420、解析器把大写 S 误算成 x 位、短输入崩溃）。明天可迭代：诊断卡支持自定义报错文本匹配；候选方向（避开权限域）：JOIN 可视化、快递单号识别。\n\n自检全部通过：26 条 #selftest 断言 + 无头 chromium 全流程（四种输入格式/九宫格点选/警告/复制/375px 零溢出/零控制台报错），在线地址已验证 200，push 提交 9f377ad。",
+     "job_id": "6ff8e716c927"
+    }
+   ]
+  },
+  {
    "date": "2026-12-15",
    "jobs": [
     {
