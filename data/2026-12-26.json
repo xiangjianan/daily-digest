@@ -1,0 +1,15 @@
+{
+ "date": "2026-12-26",
+ "jobs": [
+  {
+   "name": "每日创意小工具",
+   "emoji": "🛠️",
+   "time": "03:00",
+   "status": "ok",
+   "duration_min": 0,
+   "preview": "🔧 [2026-12-26] 每日创意小工具 #104：INVISCHAR 隐形字符侦探\n\n💡 一句话介绍：把任何可疑文本粘进来，肉眼看不见的字符全部 X 光显形——零宽水印、Trojan Source 双向控制符、ASCII 走私 Tag 字符、同形字钓鱼逐一点名，还能一键洗回干净文本。\n\n🧠 创意来源：今天 HN 上「Copy-Paste Prompt ",
+   "full": "🔧 [2026-12-26] 每日创意小工具 #104：INVISCHAR 隐形字符侦探\n\n💡 一句话介绍：把任何可疑文本粘进来，肉眼看不见的字符全部 X 光显形——零宽水印、Trojan Source 双向控制符、ASCII 走私 Tag 字符、同形字钓鱼逐一点名，还能一键洗回干净文本。\n\n🧠 创意来源：今天 HN 上「Copy-Paste Prompt Injection via ASCII Smuggler」（https://news.ycombinator.com/ 的 Show HN）与 trojansource.codes（CVE-2021-42574）、Unicode Confusables 官方库给了灵感——隐形 Unicode 已是真实攻击向量：AI 文本水印靠零宽字符簇、提示词注入靠界面全隐形的 Tag 字符（U+E0000–E007F）、钓鱼链接靠西里尔 а 仿冒拉丁 a。原创点在于：不做泛泛的「Unicode 查询表」，而是按**已知攻击向量**组织——三档判决横幅（干净/可疑/高危）、Tag 字符就地解码出走私的 ASCII 指令（`Tag(\"\\x20\")` 级别还原）、emoji 内部 ZWJ 智能识别为正当拼装不误报、净化室按类勾选实时预览三种复制产物（干净文本/诊断报告/纯可见部分），并诚实写明「隐形 ≠ 恶意」的判定口径。\n\n🛠️ 在线使用：https://xiangjianan.github.io/daily-tools/invischar-20261226/｜源码：https://github.com/xiangjianan/daily-tools/tree/main/invischar-20261226\n\n⚖️ 今日取舍：简化了「完整 Unicode 同形字库」（用手工挑选的西里尔/希腊↔拉丁高频映射表替代 confusables 全表，约 40 条覆盖最常见的钓鱼字母）；没有做 URL 分享参数——隐私工具不该把用户文本塞进链接。开发中踩了个真 bug：Tag 字符区在平面 16（U+E0020），最初写成 `\\uE0020` 平面 0 导致检测全空，已修复并有断言覆盖。明天可迭代：完整 confusables 数据、剪贴板监听自动扫描、VS Code 式行内码点标注视图。已验证：13 条 #selftest 断言 + 无头 Chromium 全流程走查（五演示判决分级/净化输出/空输入友好回退/无横向溢出）全绿，纯本地零上传。",
+   "job_id": "6ff8e716c927"
+  }
+ ]
+}
